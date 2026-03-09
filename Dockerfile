@@ -11,7 +11,7 @@ COPY . .
 # need to remove when we use dev command
 # RUN npm run build 
 
-EXPOSE 3000
+EXPOSE 3003
 
 # CMD ["node", "dist/index.js"]
 CMD ["npm", "run", "dev"]

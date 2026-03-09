@@ -1,4 +1,4 @@
-<h1 align="center">alfa-leetcode-api</h1>
+<!-- <h1 align="center">alfa-leetcode-api</h1>
 
 <p align="center">
   <strong>The API for retrieving your LeetCode profile & Problems statistics</strong>
@@ -184,4 +184,4 @@ Follow this documentation <a href="CONTRIBUTING.md" target="_blank">CONTRIBUTING
 [![LinkedIn](https://img.shields.io/badge/linkedin-%2320232a.svg?style=normal&logo=linkedIn&logoColor=%230077B5)](https://linkedin.com/in/alfaarghya)
 [![Twitter](https://img.shields.io/badge/twitter-%2320232a.svg?style=normal&logo=twitter&logoColor=%230077B5)](https://twitter.com/alfaarghya)
 [![Instagram](https://img.shields.io/badge/Instagram-%2320232a.svg?style=normal&logo=instagram&logoColor=white)](https://www.instagram.com/alfaarghya)
-[![LeetCode](https://img.shields.io/badge/LeetCode-%2320232a.svg?style=normal&logo=LeetCode&logoColor=%FFA116)](https://leetcode.com/alfaarghya/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-%2320232a.svg?style=normal&logo=LeetCode&logoColor=%FFA116)](https://leetcode.com/alfaarghya/) -->

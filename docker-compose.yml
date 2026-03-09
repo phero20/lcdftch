@@ -1,13 +1,12 @@
-version: '3.8'
-
 services:
   app:
     build: .
     container_name: alfa-leetcode-api-docker
     ports:
-      - '3000:3000'
+      - '3003:3003'
     restart: always
     environment:
+      - PORT=3003
       - WDS_SOCKET_HOST=127.0.0.1 
       - CHOKIDAR_USEPOLLING=true
       - WATCHPACK_POLLING=true

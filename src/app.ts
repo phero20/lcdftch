@@ -10,18 +10,26 @@ const cache = apicache.middleware;
 
 const limiter = rateLimit({
   windowMs: 60 * 60 * 1000, // 1 hour
-  limit: 120,
+  limit: 600,
   standardHeaders: 'draft-7',
   legacyHeaders: false,
   message: 'Too many request from this IP, try again in 1 hour',
 });
 
 app.use(cache('5 minutes'));
-app.use(cors()); //enable all CORS request
+app.use(cors({
+  origin: process.env.ALLOWED_ORIGIN || '*',
+  credentials: true
+}));
 app.use(limiter); //limit to all API
 app.use((req: express.Request, _res: Response, next: NextFunction) => {
   console.log('Requested URL:', req.originalUrl);
   next();
+});
+
+// Ping route for health checks/cron jobs
+app.get('/ping', (_req: express.Request, res: express.Response) => {
+  res.status(200).json({ status: 'ok', timestamp: new Date().toISOString() });
 });
 
 app.get('/', (_req, res) => {
